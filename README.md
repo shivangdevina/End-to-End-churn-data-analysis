@@ -1,4 +1,4 @@
-# Power BI End-to-End Churn Analysis Project
+# End-to-End Churn Analysis Project
 
 **SQL + Power BI + Machine Learning (Random Forest) | 2025**
 
